@@ -74,9 +74,9 @@ C:\kaaryab-afg-project\kaaryab-afghanistan\public\photo_2026-07-27_18-55-33.jpg
 C:\kaaryab-afg-project\kaaryab-afghanistan\public\photo_2026-07-27_18-55-26.jpg
 
 
-# Live Demo Link
+ Live Demo Link
 
-Add the deployed Vercel URL here.
+https://kaar-yab-afg.vercel.app/
 
  GitHub Link:
 
